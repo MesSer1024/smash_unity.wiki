@@ -1,1 +1,1 @@
-Documentation
+[Documentation](https://github.com/MesSer1024/smash_unity/wiki/Documentation)
